@@ -1,6 +1,7 @@
 <?php
-define('BOT_TOKEN', '8200778221:AAEUFLh1-ALkNwKM2f25W3MlsZv7ILqLUKA');
-define('ADMIN_CHAT_ID', '8847199833');
+define('BOT_TOKEN', '9239864844:AAHTi7Jei5f7euh4OUpjd-7RcUDMyz6HVVQ
+');
+define('ADMIN_CHAT_ID', '6854190878');
 define('DATA_FILE', __DIR__ . '/sesiones.json');
 
 function cargarSesiones() {
